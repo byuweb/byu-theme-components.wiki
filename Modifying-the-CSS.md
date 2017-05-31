@@ -8,7 +8,7 @@ CSS stylesheets are getting larger, more complex, and harder to maintain. This i
 
 Once you use a pre-processor, SCSS files will be translated into CSS files that your website can use.
 
-![](C:\Users\Rebecca Burkey\Desktop\scss-to-css.png)
+
 
 ## How do our files interact?
 Within each component directory are several .scss files. For example, let's look at byu-footer. It has:
