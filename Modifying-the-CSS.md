@@ -4,11 +4,9 @@ We have a certain format for how we have our scss files structured. We detail be
 
 ## What is SCSS?
 
-CSS on its own can be fun, but stylesheets are getting larger, more complex, and harder to maintain. This is where a preprocessor can help. Sass lets you use features that don't exist in CSS yet like variables, nesting, mixins, inheritance and other nifty goodies that make writing CSS fun again.
+CSS stylesheets are getting larger, more complex, and harder to maintain. This is where a preprocessor can help. SCSS, or Sassy CSS, lets you use features that don't exist in CSS yet like variables, nesting, mixins, inheritance and more. Variables can allow you to easily re-use colors without remembering their hexadecimal values. Mixins can help you re-use the same CSS attributes in multiple places without manually duplicating the code. 
 
-Once you start tinkering with Sass, it will take your preprocessed Sass file and save it as a normal CSS file that you can use in your web site.
-
-[credit: http://sass-lang.com]
+Once you use a pre-processor, SCSS files will be translated into CSS files that your website can use.
 
 ## How do our files interact?
 Within each component directory are several .scss files. For example, let's look at byu-footer. It has:
