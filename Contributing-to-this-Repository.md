@@ -39,12 +39,13 @@ You need to understand the concepts behind web components. Read these well:
 - https://developers.google.com/web/fundamentals/getting-started/primers/shadowdom
 - https://developers.google.com/web/fundamentals/getting-started/primers/customelements
 
-We are currently supporting browsers that do not fully support web components 
+After understanding those pages there are a few more things that you need to learn to build web components. Currently some of the major web browsers do not yet have full support of web components. To combat this problem we've implemented [polyfills](https://en.wikipedia.org/wiki/Polyfill), but because we're using the [Shady CSS polyfill](https://github.com/webcomponents/shadycss) you'll want to [refer to our CSS guide](https://github.com/byuweb/byu-theme-components/wiki/Modifying-the-CSS).
 
 ### File System Structure
 
-The `/components` directory contains all of the web components that make up the byu-theme-components
+The `/components` directory contains all of the web components that make up the byu-theme-components. There is a directory for each component and that directory contains all of the resources needed for that component. This includes:
 
+- The main `html` file
+- [CSS Files](https://github.com/byuweb/byu-theme-components/wiki/Modifying-the-CSS)
+- [JavaScript Files](#)
 
-
-### Understanding CSS
