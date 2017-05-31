@@ -1,6 +1,6 @@
 ## Introduction 
 
-We have a certain structure for how we have our scss files structured. We detail below how these files interact with one another and where you should make changes when you do so.
+We have a certain format for how we have our scss files structured. We detail below how these files interact with one another and where you should make changes when you do so.
 
 ## What is SCSS?
 
