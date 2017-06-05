@@ -14,10 +14,10 @@ If you find a bug you need fixed or a feature you'd like to add, you have the po
 
 2. You will need to have the following installed on your computer:
 
-    - git - https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-    - NodeJS - https://nodejs.org/en/download/
+    - git - [Git Installation Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+    - NodeJS - [NodeJS Download Page](https://nodejs.org/en/download/)
 
-3. Fork this repository: https://guides.github.com/activities/forking/
+3. Fork this repository. [Guide to Forking a Repository](https://guides.github.com/activities/forking/)
 
 5. Serve the components locally in your web browser. From the terminal and the root directory of the repository: `npm run serve`
 
@@ -33,6 +33,18 @@ If you find a bug you need fixed or a feature you'd like to add, you have the po
 8. Once your pull request has been approved you have the option to delete your fork. Do not delete the fork until the pull request has been approved.
 
 ## How to Make Changes
+
+All changes need to meet the following guidelines.
+
+- Web Components must act as much like native elements as possible.
+
+    - If your component uses HTML attributes then you must observe the attribute for changes using [attributeChangedCallback and observedAttributes](https://developers.google.com/web/fundamentals/getting-started/primers/customelements#reactions).
+
+    - Your component must define property [setters and getters](https://developers.google.com/web/fundamentals/getting-started/primers/customelements#jsapi) where appropriate.
+
+- Web components should degrade gracefully. Do you best to provide 100% functionality even when files fail to load or browsers do not support features.
+
+### Learn About Web Components
 
 You need to understand the concepts behind web components. Read these well:
 
